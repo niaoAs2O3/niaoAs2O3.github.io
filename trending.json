@@ -2,14 +2,14 @@
   "data": [
     {
       "rank": 1,
-      "owner": "alibaba",
-      "name": "open-code-review",
-      "fullName": "alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
-      "language": "Go",
-      "starsTotal": 50856,
-      "starsSince": 215,
-      "url": "https://github.com/alibaba/open-code-review"
+      "owner": "backnotprop",
+      "name": "plannotator",
+      "fullName": "backnotprop/plannotator",
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+      "language": "TypeScript",
+      "starsTotal": 11372,
+      "starsSince": 408,
+      "url": "https://github.com/backnotprop/plannotator"
     },
     {
       "rank": 2,
@@ -18,98 +18,98 @@
       "fullName": "GoogleChrome/modern-web-guidance-src",
       "description": "Keep your coding agent up to date with the latest web best practices",
       "language": "TypeScript",
-      "starsTotal": 5095,
-      "starsSince": 1925,
+      "starsTotal": 6319,
+      "starsSince": 1231,
       "url": "https://github.com/GoogleChrome/modern-web-guidance-src"
     },
     {
       "rank": 3,
-      "owner": "openai",
-      "name": "codex-security",
-      "fullName": "openai/codex-security",
-      "description": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
-      "language": "TypeScript",
-      "starsTotal": 13278,
-      "starsSince": 751,
-      "url": "https://github.com/openai/codex-security"
-    },
-    {
-      "rank": 4,
-      "owner": "ZhuLinsen",
-      "name": "daily_stock_analysis",
-      "fullName": "ZhuLinsen/daily_stock_analysis",
-      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-      "language": "Python",
-      "starsTotal": 71880,
-      "starsSince": 256,
-      "url": "https://github.com/ZhuLinsen/daily_stock_analysis"
-    },
-    {
-      "rank": 5,
-      "owner": "we-promise",
-      "name": "sure",
-      "fullName": "we-promise/sure",
-      "description": "The personal finance app for everyone (by everyone)",
-      "language": "Ruby",
-      "starsTotal": 14891,
-      "starsSince": 925,
-      "url": "https://github.com/we-promise/sure"
-    },
-    {
-      "rank": 6,
-      "owner": "backnotprop",
-      "name": "plannotator",
-      "fullName": "backnotprop/plannotator",
-      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-      "language": "TypeScript",
-      "starsTotal": 10569,
-      "starsSince": 108,
-      "url": "https://github.com/backnotprop/plannotator"
-    },
-    {
-      "rank": 7,
-      "owner": "louislam",
-      "name": "uptime-kuma",
-      "fullName": "louislam/uptime-kuma",
-      "description": "A fancy self-hosted monitoring tool",
-      "language": "JavaScript",
-      "starsTotal": 93967,
-      "starsSince": 71,
-      "url": "https://github.com/louislam/uptime-kuma"
-    },
-    {
-      "rank": 8,
-      "owner": "block",
-      "name": "buzz",
-      "fullName": "block/buzz",
-      "description": "A hive mind communication platform",
-      "language": "Rust",
-      "starsTotal": 37363,
-      "starsSince": 97,
-      "url": "https://github.com/block/buzz"
-    },
-    {
-      "rank": 9,
       "owner": "tradermonty",
       "name": "claude-trading-skills",
       "fullName": "tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "starsTotal": 4314,
-      "starsSince": 69,
+      "starsTotal": 5013,
+      "starsSince": 553,
       "url": "https://github.com/tradermonty/claude-trading-skills"
     },
     {
-      "rank": 10,
-      "owner": "tailscale",
-      "name": "tailcat",
-      "fullName": "tailscale/tailcat",
-      "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
+      "rank": 4,
+      "owner": "ChromeDevTools",
+      "name": "chrome-devtools-mcp",
+      "fullName": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "starsTotal": 56472,
+      "starsSince": 664,
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    },
+    {
+      "rank": 5,
+      "owner": "alibaba",
+      "name": "open-code-review",
+      "fullName": "alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
       "language": "Go",
-      "starsTotal": 9577,
-      "starsSince": 256,
-      "url": "https://github.com/tailscale/tailcat"
+      "starsTotal": 51579,
+      "starsSince": 893,
+      "url": "https://github.com/alibaba/open-code-review"
+    },
+    {
+      "rank": 6,
+      "owner": "QwenLM",
+      "name": "qwen-code",
+      "fullName": "QwenLM/qwen-code",
+      "description": "An open-source AI coding agent that lives in your terminal.",
+      "language": "TypeScript",
+      "starsTotal": 30425,
+      "starsSince": 64,
+      "url": "https://github.com/QwenLM/qwen-code"
+    },
+    {
+      "rank": 7,
+      "owner": "dream-num",
+      "name": "univer",
+      "fullName": "dream-num/univer",
+      "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
+      "language": "TypeScript",
+      "starsTotal": 25103,
+      "starsSince": 495,
+      "url": "https://github.com/dream-num/univer"
+    },
+    {
+      "rank": 8,
+      "owner": "ag-ui-protocol",
+      "name": "ag-ui",
+      "fullName": "ag-ui-protocol/ag-ui",
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "language": "TypeScript",
+      "starsTotal": 17470,
+      "starsSince": 9,
+      "url": "https://github.com/ag-ui-protocol/ag-ui"
+    },
+    {
+      "rank": 9,
+      "owner": "ashhart",
+      "name": "TensorFold",
+      "fullName": "ashhart/TensorFold",
+      "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
+      "language": "Zig",
+      "starsTotal": 2207,
+      "starsSince": 37,
+      "url": "https://github.com/ashhart/TensorFold"
+    },
+    {
+      "rank": 10,
+      "owner": "JuliusBrussee",
+      "name": "caveman",
+      "fullName": "JuliusBrussee/caveman",
+      "description": "🪨 why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman.",
+      "language": "Go",
+      "starsTotal": 120188,
+      "starsSince": 227,
+      "url": "https://github.com/JuliusBrussee/caveman"
     }
   ],
-  "updatedAt": "2026-11-14T07:13:39.976Z"
+  "updatedAt": "2026-11-15T07:22:33.242Z"
 }
