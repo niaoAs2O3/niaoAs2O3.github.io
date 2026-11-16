@@ -2,114 +2,114 @@
   "data": [
     {
       "rank": 1,
-      "owner": "backnotprop",
-      "name": "plannotator",
-      "fullName": "backnotprop/plannotator",
-      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-      "language": "TypeScript",
-      "starsTotal": 11372,
-      "starsSince": 408,
-      "url": "https://github.com/backnotprop/plannotator"
-    },
-    {
-      "rank": 2,
-      "owner": "GoogleChrome",
-      "name": "modern-web-guidance-src",
-      "fullName": "GoogleChrome/modern-web-guidance-src",
-      "description": "Keep your coding agent up to date with the latest web best practices",
-      "language": "TypeScript",
-      "starsTotal": 6319,
-      "starsSince": 1231,
-      "url": "https://github.com/GoogleChrome/modern-web-guidance-src"
-    },
-    {
-      "rank": 3,
-      "owner": "tradermonty",
-      "name": "claude-trading-skills",
-      "fullName": "tradermonty/claude-trading-skills",
-      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-      "language": "Python",
-      "starsTotal": 5013,
-      "starsSince": 553,
-      "url": "https://github.com/tradermonty/claude-trading-skills"
-    },
-    {
-      "rank": 4,
-      "owner": "ChromeDevTools",
-      "name": "chrome-devtools-mcp",
-      "fullName": "ChromeDevTools/chrome-devtools-mcp",
-      "description": "Chrome DevTools for coding agents",
-      "language": "TypeScript",
-      "starsTotal": 56472,
-      "starsSince": 664,
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
-    },
-    {
-      "rank": 5,
-      "owner": "alibaba",
-      "name": "open-code-review",
-      "fullName": "alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
-      "language": "Go",
-      "starsTotal": 51579,
-      "starsSince": 893,
-      "url": "https://github.com/alibaba/open-code-review"
-    },
-    {
-      "rank": 6,
-      "owner": "QwenLM",
-      "name": "qwen-code",
-      "fullName": "QwenLM/qwen-code",
-      "description": "An open-source AI coding agent that lives in your terminal.",
-      "language": "TypeScript",
-      "starsTotal": 30425,
-      "starsSince": 64,
-      "url": "https://github.com/QwenLM/qwen-code"
-    },
-    {
-      "rank": 7,
       "owner": "dream-num",
       "name": "univer",
       "fullName": "dream-num/univer",
       "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
       "language": "TypeScript",
-      "starsTotal": 25103,
-      "starsSince": 495,
+      "starsTotal": 26633,
+      "starsSince": 988,
       "url": "https://github.com/dream-num/univer"
     },
     {
-      "rank": 8,
+      "rank": 2,
       "owner": "ag-ui-protocol",
       "name": "ag-ui",
       "fullName": "ag-ui-protocol/ag-ui",
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
-      "starsTotal": 17470,
-      "starsSince": 9,
+      "starsTotal": 18171,
+      "starsSince": 355,
       "url": "https://github.com/ag-ui-protocol/ag-ui"
     },
     {
+      "rank": 3,
+      "owner": "google-labs-code",
+      "name": "stitch-skills",
+      "fullName": "google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "starsTotal": 9473,
+      "starsSince": 247,
+      "url": "https://github.com/google-labs-code/stitch-skills"
+    },
+    {
+      "rank": 4,
+      "owner": "backnotprop",
+      "name": "plannotator",
+      "fullName": "backnotprop/plannotator",
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+      "language": "TypeScript",
+      "starsTotal": 12068,
+      "starsSince": 866,
+      "url": "https://github.com/backnotprop/plannotator"
+    },
+    {
+      "rank": 5,
+      "owner": "ChromeDevTools",
+      "name": "chrome-devtools-mcp",
+      "fullName": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "starsTotal": 57240,
+      "starsSince": 717,
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    },
+    {
+      "rank": 6,
+      "owner": "alibaba",
+      "name": "open-code-review",
+      "fullName": "alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+      "language": "Go",
+      "starsTotal": 52435,
+      "starsSince": 691,
+      "url": "https://github.com/alibaba/open-code-review"
+    },
+    {
+      "rank": 7,
+      "owner": "Tencent",
+      "name": "LoopForge",
+      "fullName": "Tencent/LoopForge",
+      "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
+      "language": "Go",
+      "starsTotal": 1877,
+      "starsSince": 423,
+      "url": "https://github.com/Tencent/LoopForge"
+    },
+    {
+      "rank": 8,
+      "owner": "ggml-org",
+      "name": "ggml",
+      "fullName": "ggml-org/ggml",
+      "description": "Tensor library for machine learning",
+      "language": "C++",
+      "starsTotal": 16006,
+      "starsSince": 43,
+      "url": "https://github.com/ggml-org/ggml"
+    },
+    {
       "rank": 9,
-      "owner": "ashhart",
-      "name": "TensorFold",
-      "fullName": "ashhart/TensorFold",
-      "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
-      "language": "Zig",
-      "starsTotal": 2207,
-      "starsSince": 37,
-      "url": "https://github.com/ashhart/TensorFold"
+      "owner": "elementalsouls",
+      "name": "Claude-BugHunter",
+      "fullName": "elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "starsTotal": 6778,
+      "starsSince": 98,
+      "url": "https://github.com/elementalsouls/Claude-BugHunter"
     },
     {
       "rank": 10,
-      "owner": "JuliusBrussee",
-      "name": "caveman",
-      "fullName": "JuliusBrussee/caveman",
-      "description": "🪨 why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman.",
-      "language": "Go",
-      "starsTotal": 120188,
-      "starsSince": 227,
-      "url": "https://github.com/JuliusBrussee/caveman"
+      "owner": "GoogleChrome",
+      "name": "modern-web-guidance-src",
+      "fullName": "GoogleChrome/modern-web-guidance-src",
+      "description": "Keep your coding agent up to date with the latest web best practices",
+      "language": "TypeScript",
+      "starsTotal": 7500,
+      "starsSince": 1219,
+      "url": "https://github.com/GoogleChrome/modern-web-guidance-src"
     }
   ],
-  "updatedAt": "2026-11-15T07:22:33.242Z"
+  "updatedAt": "2026-11-16T07:28:44.667Z"
 }
