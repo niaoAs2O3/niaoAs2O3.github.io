@@ -2,58 +2,58 @@
   "data": [
     {
       "rank": 1,
-      "owner": "ag-ui-protocol",
-      "name": "ag-ui",
-      "fullName": "ag-ui-protocol/ag-ui",
-      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-      "language": "TypeScript",
-      "starsTotal": 19581,
-      "starsSince": 791,
-      "url": "https://github.com/ag-ui-protocol/ag-ui"
-    },
-    {
-      "rank": 2,
-      "owner": "backnotprop",
-      "name": "plannotator",
-      "fullName": "backnotprop/plannotator",
-      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-      "language": "TypeScript",
-      "starsTotal": 12821,
-      "starsSince": 696,
-      "url": "https://github.com/backnotprop/plannotator"
-    },
-    {
-      "rank": 3,
-      "owner": "dream-num",
-      "name": "univer",
-      "fullName": "dream-num/univer",
-      "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
-      "language": "TypeScript",
-      "starsTotal": 28555,
-      "starsSince": 1828,
-      "url": "https://github.com/dream-num/univer"
-    },
-    {
-      "rank": 4,
-      "owner": "tradermonty",
-      "name": "claude-trading-skills",
-      "fullName": "tradermonty/claude-trading-skills",
-      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-      "language": "Python",
-      "starsTotal": 6612,
-      "starsSince": 837,
-      "url": "https://github.com/tradermonty/claude-trading-skills"
-    },
-    {
-      "rank": 5,
       "owner": "elementalsouls",
       "name": "Claude-BugHunter",
       "fullName": "elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "starsTotal": 7837,
-      "starsSince": 1094,
+      "starsTotal": 9999,
+      "starsSince": 1005,
       "url": "https://github.com/elementalsouls/Claude-BugHunter"
+    },
+    {
+      "rank": 2,
+      "owner": "mvanhorn",
+      "name": "last30days-skill",
+      "fullName": "mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "language": "Python",
+      "starsTotal": 69421,
+      "starsSince": 696,
+      "url": "https://github.com/mvanhorn/last30days-skill"
+    },
+    {
+      "rank": 3,
+      "owner": "alibaba",
+      "name": "open-code-review",
+      "fullName": "alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+      "language": "Go",
+      "starsTotal": 53991,
+      "starsSince": 763,
+      "url": "https://github.com/alibaba/open-code-review"
+    },
+    {
+      "rank": 4,
+      "owner": "Tencent",
+      "name": "LoopForge",
+      "fullName": "Tencent/LoopForge",
+      "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
+      "language": "Go",
+      "starsTotal": 3577,
+      "starsSince": 591,
+      "url": "https://github.com/Tencent/LoopForge"
+    },
+    {
+      "rank": 5,
+      "owner": "dream-num",
+      "name": "univer",
+      "fullName": "dream-num/univer",
+      "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
+      "language": "TypeScript",
+      "starsTotal": 29557,
+      "starsSince": 1774,
+      "url": "https://github.com/dream-num/univer"
     },
     {
       "rank": 6,
@@ -62,54 +62,54 @@
       "fullName": "getarcaneapp/arcane",
       "description": "Modern Docker Management, Designed for Everyone",
       "language": "Go",
-      "starsTotal": 8957,
-      "starsSince": 46,
+      "starsTotal": 9506,
+      "starsSince": 618,
       "url": "https://github.com/getarcaneapp/arcane"
     },
     {
       "rank": 7,
-      "owner": "DeanChensj",
-      "name": "jiangshan-map",
-      "fullName": "DeanChensj/jiangshan-map",
-      "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 198 territory snapshots, ancient-to-modern place genealogy &amp; classical poetry routes",
-      "language": "JavaScript",
-      "starsTotal": 7400,
-      "starsSince": 288,
-      "url": "https://github.com/DeanChensj/jiangshan-map"
-    },
-    {
-      "rank": 8,
       "owner": "google-labs-code",
       "name": "stitch-skills",
       "fullName": "google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "starsTotal": 9868,
-      "starsSince": 529,
+      "starsTotal": 10226,
+      "starsSince": 350,
       "url": "https://github.com/google-labs-code/stitch-skills"
     },
     {
+      "rank": 8,
+      "owner": "cursor",
+      "name": "plugins",
+      "fullName": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "starsTotal": 17001,
+      "starsSince": 201,
+      "url": "https://github.com/cursor/plugins"
+    },
+    {
       "rank": 9,
-      "owner": "mvanhorn",
-      "name": "last30days-skill",
-      "fullName": "mvanhorn/last30days-skill",
-      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-      "language": "Python",
-      "starsTotal": 68420,
-      "starsSince": 135,
-      "url": "https://github.com/mvanhorn/last30days-skill"
+      "owner": "obra",
+      "name": "superpowers",
+      "fullName": "obra/superpowers",
+      "description": "An agentic skills framework &amp; software development methodology that works.",
+      "language": "Shell",
+      "starsTotal": 319581,
+      "starsSince": 1917,
+      "url": "https://github.com/obra/superpowers"
     },
     {
       "rank": 10,
-      "owner": "NVIDIA",
-      "name": "SkillEvaluator",
-      "fullName": "NVIDIA/SkillEvaluator",
-      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior.",
-      "language": "Python",
-      "starsTotal": 3049,
-      "starsSince": 873,
-      "url": "https://github.com/NVIDIA/SkillEvaluator"
+      "owner": "ag-ui-protocol",
+      "name": "ag-ui",
+      "fullName": "ag-ui-protocol/ag-ui",
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "language": "TypeScript",
+      "starsTotal": 20182,
+      "starsSince": 1445,
+      "url": "https://github.com/ag-ui-protocol/ag-ui"
     }
   ],
-  "updatedAt": "2026-11-17T08:41:22.687Z"
+  "updatedAt": "2026-11-18T08:05:19.518Z"
 }
