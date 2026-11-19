@@ -2,114 +2,114 @@
   "data": [
     {
       "rank": 1,
-      "owner": "elementalsouls",
-      "name": "Claude-BugHunter",
-      "fullName": "elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "language": "Python",
-      "starsTotal": 9999,
-      "starsSince": 1005,
-      "url": "https://github.com/elementalsouls/Claude-BugHunter"
-    },
-    {
-      "rank": 2,
-      "owner": "mvanhorn",
-      "name": "last30days-skill",
-      "fullName": "mvanhorn/last30days-skill",
-      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-      "language": "Python",
-      "starsTotal": 69421,
-      "starsSince": 696,
-      "url": "https://github.com/mvanhorn/last30days-skill"
-    },
-    {
-      "rank": 3,
-      "owner": "alibaba",
-      "name": "open-code-review",
-      "fullName": "alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
-      "language": "Go",
-      "starsTotal": 53991,
-      "starsSince": 763,
-      "url": "https://github.com/alibaba/open-code-review"
-    },
-    {
-      "rank": 4,
-      "owner": "Tencent",
-      "name": "LoopForge",
-      "fullName": "Tencent/LoopForge",
-      "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
-      "language": "Go",
-      "starsTotal": 3577,
-      "starsSince": 591,
-      "url": "https://github.com/Tencent/LoopForge"
-    },
-    {
-      "rank": 5,
-      "owner": "dream-num",
-      "name": "univer",
-      "fullName": "dream-num/univer",
-      "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
-      "language": "TypeScript",
-      "starsTotal": 29557,
-      "starsSince": 1774,
-      "url": "https://github.com/dream-num/univer"
-    },
-    {
-      "rank": 6,
-      "owner": "getarcaneapp",
-      "name": "arcane",
-      "fullName": "getarcaneapp/arcane",
-      "description": "Modern Docker Management, Designed for Everyone",
-      "language": "Go",
-      "starsTotal": 9506,
-      "starsSince": 618,
-      "url": "https://github.com/getarcaneapp/arcane"
-    },
-    {
-      "rank": 7,
-      "owner": "google-labs-code",
-      "name": "stitch-skills",
-      "fullName": "google-labs-code/stitch-skills",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "language": "TypeScript",
-      "starsTotal": 10226,
-      "starsSince": 350,
-      "url": "https://github.com/google-labs-code/stitch-skills"
-    },
-    {
-      "rank": 8,
       "owner": "cursor",
       "name": "plugins",
       "fullName": "cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "starsTotal": 17001,
-      "starsSince": 201,
+      "starsTotal": 17356,
+      "starsSince": 314,
       "url": "https://github.com/cursor/plugins"
     },
     {
-      "rank": 9,
-      "owner": "obra",
-      "name": "superpowers",
-      "fullName": "obra/superpowers",
-      "description": "An agentic skills framework &amp; software development methodology that works.",
+      "rank": 2,
+      "owner": "HKUDS",
+      "name": "CLI-Anything",
+      "fullName": "HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "language": "Python",
+      "starsTotal": 60065,
+      "starsSince": 389,
+      "url": "https://github.com/HKUDS/CLI-Anything"
+    },
+    {
+      "rank": 3,
+      "owner": "mvanhorn",
+      "name": "last30days-skill",
+      "fullName": "mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "language": "Python",
+      "starsTotal": 70333,
+      "starsSince": 1059,
+      "url": "https://github.com/mvanhorn/last30days-skill"
+    },
+    {
+      "rank": 4,
+      "owner": "getarcaneapp",
+      "name": "arcane",
+      "fullName": "getarcaneapp/arcane",
+      "description": "Modern Docker Management, Designed for Everyone",
+      "language": "Go",
+      "starsTotal": 9974,
+      "starsSince": 547,
+      "url": "https://github.com/getarcaneapp/arcane"
+    },
+    {
+      "rank": 5,
+      "owner": "NVIDIA",
+      "name": "SkillEvaluator",
+      "fullName": "NVIDIA/SkillEvaluator",
+      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "language": "Python",
+      "starsTotal": 3919,
+      "starsSince": 312,
+      "url": "https://github.com/NVIDIA/SkillEvaluator"
+    },
+    {
+      "rank": 6,
+      "owner": "nvm-sh",
+      "name": "nvm",
+      "fullName": "nvm-sh/nvm",
+      "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
-      "starsTotal": 319581,
-      "starsSince": 1917,
-      "url": "https://github.com/obra/superpowers"
+      "starsTotal": 96201,
+      "starsSince": 237,
+      "url": "https://github.com/nvm-sh/nvm"
+    },
+    {
+      "rank": 7,
+      "owner": "astral-sh",
+      "name": "uv",
+      "fullName": "astral-sh/uv",
+      "description": "An extremely fast Python package and project manager, written in Rust.",
+      "language": "Rust",
+      "starsTotal": 92339,
+      "starsSince": 258,
+      "url": "https://github.com/astral-sh/uv"
+    },
+    {
+      "rank": 8,
+      "owner": "google-research",
+      "name": "paper-orchestra",
+      "fullName": "google-research/paper-orchestra",
+      "description": "PaperOrchestra is a multi-agent framework for automated AI research paper writing.",
+      "language": "Python",
+      "starsTotal": 4625,
+      "starsSince": 1524,
+      "url": "https://github.com/google-research/paper-orchestra"
+    },
+    {
+      "rank": 9,
+      "owner": "google-labs-code",
+      "name": "stitch-skills",
+      "fullName": "google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "starsTotal": 10525,
+      "starsSince": 365,
+      "url": "https://github.com/google-labs-code/stitch-skills"
     },
     {
       "rank": 10,
-      "owner": "ag-ui-protocol",
-      "name": "ag-ui",
-      "fullName": "ag-ui-protocol/ag-ui",
-      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-      "language": "TypeScript",
-      "starsTotal": 20182,
-      "starsSince": 1445,
-      "url": "https://github.com/ag-ui-protocol/ag-ui"
+      "owner": "sveltejs",
+      "name": "svelte",
+      "fullName": "sveltejs/svelte",
+      "description": "web development for the rest of us",
+      "language": "JavaScript",
+      "starsTotal": 89714,
+      "starsSince": 692,
+      "url": "https://github.com/sveltejs/svelte"
     }
   ],
-  "updatedAt": "2026-11-18T08:05:19.518Z"
+  "updatedAt": "2026-11-19T08:11:53.201Z"
 }
