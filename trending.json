@@ -2,114 +2,114 @@
   "data": [
     {
       "rank": 1,
-      "owner": "cursor",
-      "name": "plugins",
-      "fullName": "cursor/plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "language": "TypeScript",
-      "starsTotal": 17356,
-      "starsSince": 314,
-      "url": "https://github.com/cursor/plugins"
+      "owner": "elementalsouls",
+      "name": "Claude-BugHunter",
+      "fullName": "elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "starsTotal": 13034,
+      "starsSince": 1349,
+      "url": "https://github.com/elementalsouls/Claude-BugHunter"
     },
     {
       "rank": 2,
+      "owner": "obra",
+      "name": "superpowers",
+      "fullName": "obra/superpowers",
+      "description": "An agentic skills framework &amp; software development methodology that works.",
+      "language": "Shell",
+      "starsTotal": 322334,
+      "starsSince": 2028,
+      "url": "https://github.com/obra/superpowers"
+    },
+    {
+      "rank": 3,
       "owner": "HKUDS",
       "name": "CLI-Anything",
       "fullName": "HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "starsTotal": 60065,
-      "starsSince": 389,
+      "starsTotal": 60813,
+      "starsSince": 898,
       "url": "https://github.com/HKUDS/CLI-Anything"
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "owner": "jingyaogong",
+      "name": "minimind",
+      "fullName": "jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "language": "Python",
+      "starsTotal": 67250,
+      "starsSince": 238,
+      "url": "https://github.com/jingyaogong/minimind"
+    },
+    {
+      "rank": 5,
+      "owner": "cursor",
+      "name": "plugins",
+      "fullName": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "starsTotal": 17648,
+      "starsSince": 384,
+      "url": "https://github.com/cursor/plugins"
+    },
+    {
+      "rank": 6,
+      "owner": "firecrawl",
+      "name": "firecrawl",
+      "fullName": "firecrawl/firecrawl",
+      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and 550+ data providers through one API.",
+      "language": "TypeScript",
+      "starsTotal": 204571,
+      "starsSince": 825,
+      "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+      "rank": 7,
+      "owner": "nginx",
+      "name": "nginx",
+      "fullName": "nginx/nginx",
+      "description": "The official NGINX Open Source repository.",
+      "language": "C",
+      "starsTotal": 32423,
+      "starsSince": 73,
+      "url": "https://github.com/nginx/nginx"
+    },
+    {
+      "rank": 8,
+      "owner": "openvinotoolkit",
+      "name": "openvino",
+      "fullName": "openvinotoolkit/openvino",
+      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "language": "C++",
+      "starsTotal": 11629,
+      "starsSince": 246,
+      "url": "https://github.com/openvinotoolkit/openvino"
+    },
+    {
+      "rank": 9,
+      "owner": "cathrynlavery",
+      "name": "diagram-design",
+      "fullName": "cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 45 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "language": "HTML",
+      "starsTotal": 68869,
+      "starsSince": 271,
+      "url": "https://github.com/cathrynlavery/diagram-design"
+    },
+    {
+      "rank": 10,
       "owner": "mvanhorn",
       "name": "last30days-skill",
       "fullName": "mvanhorn/last30days-skill",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
-      "starsTotal": 70333,
-      "starsSince": 1059,
+      "starsTotal": 71026,
+      "starsSince": 954,
       "url": "https://github.com/mvanhorn/last30days-skill"
-    },
-    {
-      "rank": 4,
-      "owner": "getarcaneapp",
-      "name": "arcane",
-      "fullName": "getarcaneapp/arcane",
-      "description": "Modern Docker Management, Designed for Everyone",
-      "language": "Go",
-      "starsTotal": 9974,
-      "starsSince": 547,
-      "url": "https://github.com/getarcaneapp/arcane"
-    },
-    {
-      "rank": 5,
-      "owner": "NVIDIA",
-      "name": "SkillEvaluator",
-      "fullName": "NVIDIA/SkillEvaluator",
-      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
-      "language": "Python",
-      "starsTotal": 3919,
-      "starsSince": 312,
-      "url": "https://github.com/NVIDIA/SkillEvaluator"
-    },
-    {
-      "rank": 6,
-      "owner": "nvm-sh",
-      "name": "nvm",
-      "fullName": "nvm-sh/nvm",
-      "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-      "language": "Shell",
-      "starsTotal": 96201,
-      "starsSince": 237,
-      "url": "https://github.com/nvm-sh/nvm"
-    },
-    {
-      "rank": 7,
-      "owner": "astral-sh",
-      "name": "uv",
-      "fullName": "astral-sh/uv",
-      "description": "An extremely fast Python package and project manager, written in Rust.",
-      "language": "Rust",
-      "starsTotal": 92339,
-      "starsSince": 258,
-      "url": "https://github.com/astral-sh/uv"
-    },
-    {
-      "rank": 8,
-      "owner": "google-research",
-      "name": "paper-orchestra",
-      "fullName": "google-research/paper-orchestra",
-      "description": "PaperOrchestra is a multi-agent framework for automated AI research paper writing.",
-      "language": "Python",
-      "starsTotal": 4625,
-      "starsSince": 1524,
-      "url": "https://github.com/google-research/paper-orchestra"
-    },
-    {
-      "rank": 9,
-      "owner": "google-labs-code",
-      "name": "stitch-skills",
-      "fullName": "google-labs-code/stitch-skills",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "language": "TypeScript",
-      "starsTotal": 10525,
-      "starsSince": 365,
-      "url": "https://github.com/google-labs-code/stitch-skills"
-    },
-    {
-      "rank": 10,
-      "owner": "sveltejs",
-      "name": "svelte",
-      "fullName": "sveltejs/svelte",
-      "description": "web development for the rest of us",
-      "language": "JavaScript",
-      "starsTotal": 89714,
-      "starsSince": 692,
-      "url": "https://github.com/sveltejs/svelte"
     }
   ],
-  "updatedAt": "2026-11-19T08:11:53.201Z"
+  "updatedAt": "2026-11-20T07:54:40.284Z"
 }
