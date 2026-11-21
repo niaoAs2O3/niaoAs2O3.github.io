@@ -7,8 +7,8 @@
       "fullName": "elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "starsTotal": 13034,
-      "starsSince": 1349,
+      "starsTotal": 14775,
+      "starsSince": 1622,
       "url": "https://github.com/elementalsouls/Claude-BugHunter"
     },
     {
@@ -18,8 +18,8 @@
       "fullName": "obra/superpowers",
       "description": "An agentic skills framework &amp; software development methodology that works.",
       "language": "Shell",
-      "starsTotal": 322334,
-      "starsSince": 2028,
+      "starsTotal": 323017,
+      "starsSince": 890,
       "url": "https://github.com/obra/superpowers"
     },
     {
@@ -29,8 +29,8 @@
       "fullName": "HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "starsTotal": 60813,
-      "starsSince": 898,
+      "starsTotal": 61591,
+      "starsSince": 773,
       "url": "https://github.com/HKUDS/CLI-Anything"
     },
     {
@@ -40,8 +40,8 @@
       "fullName": "jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "starsTotal": 67250,
-      "starsSince": 238,
+      "starsTotal": 67841,
+      "starsSince": 847,
       "url": "https://github.com/jingyaogong/minimind"
     },
     {
@@ -51,8 +51,8 @@
       "fullName": "cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "starsTotal": 17648,
-      "starsSince": 384,
+      "starsTotal": 17925,
+      "starsSince": 299,
       "url": "https://github.com/cursor/plugins"
     },
     {
@@ -60,10 +60,10 @@
       "owner": "firecrawl",
       "name": "firecrawl",
       "fullName": "firecrawl/firecrawl",
-      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and 550+ data providers through one API.",
+      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
       "language": "TypeScript",
-      "starsTotal": 204571,
-      "starsSince": 825,
+      "starsTotal": 205544,
+      "starsSince": 1241,
       "url": "https://github.com/firecrawl/firecrawl"
     },
     {
@@ -73,8 +73,8 @@
       "fullName": "nginx/nginx",
       "description": "The official NGINX Open Source repository.",
       "language": "C",
-      "starsTotal": 32423,
-      "starsSince": 73,
+      "starsTotal": 32626,
+      "starsSince": 246,
       "url": "https://github.com/nginx/nginx"
     },
     {
@@ -84,8 +84,8 @@
       "fullName": "openvinotoolkit/openvino",
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "language": "C++",
-      "starsTotal": 11629,
-      "starsSince": 246,
+      "starsTotal": 11837,
+      "starsSince": 217,
       "url": "https://github.com/openvinotoolkit/openvino"
     },
     {
@@ -95,8 +95,8 @@
       "fullName": "cathrynlavery/diagram-design",
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 45 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "HTML",
-      "starsTotal": 68869,
-      "starsSince": 271,
+      "starsTotal": 69457,
+      "starsSince": 636,
       "url": "https://github.com/cathrynlavery/diagram-design"
     },
     {
@@ -106,10 +106,10 @@
       "fullName": "mvanhorn/last30days-skill",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
-      "starsTotal": 71026,
-      "starsSince": 954,
+      "starsTotal": 71601,
+      "starsSince": 681,
       "url": "https://github.com/mvanhorn/last30days-skill"
     }
   ],
-  "updatedAt": "2026-11-20T07:54:40.284Z"
+  "updatedAt": "2026-11-21T07:53:01.623Z"
 }
