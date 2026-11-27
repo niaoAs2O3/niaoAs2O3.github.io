@@ -7,8 +7,8 @@
       "fullName": "elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "starsTotal": 23557,
-      "starsSince": 1652,
+      "starsTotal": 25180,
+      "starsSince": 1597,
       "url": "https://github.com/elementalsouls/Claude-BugHunter"
     },
     {
@@ -18,8 +18,8 @@
       "fullName": "obra/superpowers",
       "description": "An agentic skills framework &amp; software development methodology that works.",
       "language": "Shell",
-      "starsTotal": 326940,
-      "starsSince": 903,
+      "starsTotal": 327819,
+      "starsSince": 854,
       "url": "https://github.com/obra/superpowers"
     },
     {
@@ -29,8 +29,8 @@
       "fullName": "HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "starsTotal": 65954,
-      "starsSince": 1106,
+      "starsTotal": 66630,
+      "starsSince": 746,
       "url": "https://github.com/HKUDS/CLI-Anything"
     },
     {
@@ -40,8 +40,8 @@
       "fullName": "jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "starsTotal": 71305,
-      "starsSince": 826,
+      "starsTotal": 71953,
+      "starsSince": 702,
       "url": "https://github.com/jingyaogong/minimind"
     },
     {
@@ -51,8 +51,8 @@
       "fullName": "cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "starsTotal": 19630,
-      "starsSince": 416,
+      "starsTotal": 19876,
+      "starsSince": 270,
       "url": "https://github.com/cursor/plugins"
     },
     {
@@ -62,8 +62,8 @@
       "fullName": "firecrawl/firecrawl",
       "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
       "language": "TypeScript",
-      "starsTotal": 210398,
-      "starsSince": 1135,
+      "starsTotal": 211221,
+      "starsSince": 1046,
       "url": "https://github.com/firecrawl/firecrawl"
     },
     {
@@ -73,8 +73,8 @@
       "fullName": "nginx/nginx",
       "description": "The official NGINX Open Source repository.",
       "language": "C",
-      "starsTotal": 33434,
-      "starsSince": 176,
+      "starsTotal": 33576,
+      "starsSince": 150,
       "url": "https://github.com/nginx/nginx"
     },
     {
@@ -84,8 +84,8 @@
       "fullName": "openvinotoolkit/openvino",
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "language": "C++",
-      "starsTotal": 12718,
-      "starsSince": 191,
+      "starsTotal": 12869,
+      "starsSince": 176,
       "url": "https://github.com/openvinotoolkit/openvino"
     },
     {
@@ -95,8 +95,8 @@
       "fullName": "cathrynlavery/diagram-design",
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "HTML",
-      "starsTotal": 73393,
-      "starsSince": 1141,
+      "starsTotal": 74146,
+      "starsSince": 955,
       "url": "https://github.com/cathrynlavery/diagram-design"
     },
     {
@@ -106,10 +106,10 @@
       "fullName": "mvanhorn/last30days-skill",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
-      "starsTotal": 75372,
-      "starsSince": 945,
+      "starsTotal": 76020,
+      "starsSince": 759,
       "url": "https://github.com/mvanhorn/last30days-skill"
     }
   ],
-  "updatedAt": "2026-11-26T09:01:47.344Z"
+  "updatedAt": "2026-11-27T09:18:59.532Z"
 }
