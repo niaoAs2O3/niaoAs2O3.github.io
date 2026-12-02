@@ -7,8 +7,8 @@
       "fullName": "elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "starsTotal": 31249,
-      "starsSince": 1590,
+      "starsTotal": 33063,
+      "starsSince": 1593,
       "url": "https://github.com/elementalsouls/Claude-BugHunter"
     },
     {
@@ -18,8 +18,8 @@
       "fullName": "obra/superpowers",
       "description": "An agentic skills framework &amp; software development methodology that works.",
       "language": "Shell",
-      "starsTotal": 331488,
-      "starsSince": 1020,
+      "starsTotal": 331364,
+      "starsSince": 975,
       "url": "https://github.com/obra/superpowers"
     },
     {
@@ -29,8 +29,8 @@
       "fullName": "HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "starsTotal": 69276,
-      "starsSince": 617,
+      "starsTotal": 69921,
+      "starsSince": 578,
       "url": "https://github.com/HKUDS/CLI-Anything"
     },
     {
@@ -40,8 +40,8 @@
       "fullName": "jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "starsTotal": 74183,
-      "starsSince": 696,
+      "starsTotal": 74774,
+      "starsSince": 557,
       "url": "https://github.com/jingyaogong/minimind"
     },
     {
@@ -51,8 +51,8 @@
       "fullName": "cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "starsTotal": 20788,
-      "starsSince": 231,
+      "starsTotal": 21058,
+      "starsSince": 232,
       "url": "https://github.com/cursor/plugins"
     },
     {
@@ -62,8 +62,8 @@
       "fullName": "firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "starsTotal": 214279,
-      "starsSince": 814,
+      "starsTotal": 215327,
+      "starsSince": 842,
       "url": "https://github.com/firecrawl/firecrawl"
     },
     {
@@ -73,8 +73,8 @@
       "fullName": "nginx/nginx",
       "description": "The official NGINX Open Source repository.",
       "language": "C",
-      "starsTotal": 34111,
-      "starsSince": 145,
+      "starsTotal": 34257,
+      "starsSince": 130,
       "url": "https://github.com/nginx/nginx"
     },
     {
@@ -84,8 +84,8 @@
       "fullName": "openvinotoolkit/openvino",
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "language": "C++",
-      "starsTotal": 13423,
-      "starsSince": 165,
+      "starsTotal": 13598,
+      "starsSince": 157,
       "url": "https://github.com/openvinotoolkit/openvino"
     },
     {
@@ -93,10 +93,10 @@
       "owner": "cathrynlavery",
       "name": "diagram-design",
       "fullName": "cathrynlavery/diagram-design",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "HTML",
-      "starsTotal": 76972,
-      "starsSince": 893,
+      "starsTotal": 77833,
+      "starsSince": 807,
       "url": "https://github.com/cathrynlavery/diagram-design"
     },
     {
@@ -106,10 +106,10 @@
       "fullName": "mvanhorn/last30days-skill",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
-      "starsTotal": 78737,
-      "starsSince": 754,
+      "starsTotal": 79522,
+      "starsSince": 691,
       "url": "https://github.com/mvanhorn/last30days-skill"
     }
   ],
-  "updatedAt": "2026-12-01T16:52:05.311Z"
+  "updatedAt": "2026-12-02T22:14:48.029Z"
 }
