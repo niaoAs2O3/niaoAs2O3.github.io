@@ -2,114 +2,114 @@
   "data": [
     {
       "rank": 1,
-      "owner": "Infisical",
-      "name": "infisical",
-      "fullName": "Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "language": "TypeScript",
-      "starsTotal": 32171,
-      "starsSince": 499,
-      "url": "https://github.com/Infisical/infisical"
-    },
-    {
-      "rank": 2,
-      "owner": "jundot",
-      "name": "omlx",
-      "fullName": "jundot/omlx",
-      "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "language": "Python",
-      "starsTotal": 24569,
-      "starsSince": 81,
-      "url": "https://github.com/jundot/omlx"
-    },
-    {
-      "rank": 3,
-      "owner": "unslothai",
-      "name": "unsloth",
-      "fullName": "unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "language": "Python",
-      "starsTotal": 81354,
-      "starsSince": 181,
-      "url": "https://github.com/unslothai/unsloth"
-    },
-    {
-      "rank": 4,
-      "owner": "mattpocock",
-      "name": "skills",
-      "fullName": "mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "starsTotal": 340759,
-      "starsSince": 1125,
-      "url": "https://github.com/mattpocock/skills"
-    },
-    {
-      "rank": 5,
-      "owner": "bitcoin",
-      "name": "bitcoin",
-      "fullName": "bitcoin/bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "language": "C++",
-      "starsTotal": 91379,
-      "starsSince": 307,
-      "url": "https://github.com/bitcoin/bitcoin"
-    },
-    {
-      "rank": 6,
       "owner": "Niko1221",
       "name": "Strata",
       "fullName": "Niko1221/Strata",
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
-      "starsTotal": 52374,
-      "starsSince": 804,
+      "starsTotal": 55105,
+      "starsSince": 1170,
       "url": "https://github.com/Niko1221/Strata"
     },
     {
-      "rank": 7,
-      "owner": "ggml-org",
-      "name": "llama.cpp",
-      "fullName": "ggml-org/llama.cpp",
-      "description": "LLM inference in C/C++",
+      "rank": 2,
+      "owner": "bitcoin",
+      "name": "bitcoin",
+      "fullName": "bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
-      "starsTotal": 137761,
-      "starsSince": 173,
-      "url": "https://github.com/ggml-org/llama.cpp"
+      "starsTotal": 91908,
+      "starsSince": 276,
+      "url": "https://github.com/bitcoin/bitcoin"
+    },
+    {
+      "rank": 3,
+      "owner": "andrewyng",
+      "name": "openworker",
+      "fullName": "andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "starsTotal": 21698,
+      "starsSince": 427,
+      "url": "https://github.com/andrewyng/openworker"
+    },
+    {
+      "rank": 4,
+      "owner": "jundot",
+      "name": "omlx",
+      "fullName": "jundot/omlx",
+      "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "starsTotal": 24866,
+      "starsSince": 306,
+      "url": "https://github.com/jundot/omlx"
+    },
+    {
+      "rank": 5,
+      "owner": "jesdga95",
+      "name": "basalt",
+      "fullName": "jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "starsTotal": 3679,
+      "starsSince": 304,
+      "url": "https://github.com/jesdga95/basalt"
+    },
+    {
+      "rank": 6,
+      "owner": "Infisical",
+      "name": "infisical",
+      "fullName": "Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "starsTotal": 32784,
+      "starsSince": 702,
+      "url": "https://github.com/Infisical/infisical"
+    },
+    {
+      "rank": 7,
+      "owner": "ChromeDevTools",
+      "name": "chrome-devtools-mcp",
+      "fullName": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "starsTotal": 61535,
+      "starsSince": 405,
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
     },
     {
       "rank": 8,
-      "owner": "cursor",
-      "name": "plugins",
-      "fullName": "cursor/plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "language": "TypeScript",
-      "starsTotal": 21985,
-      "starsSince": 274,
-      "url": "https://github.com/cursor/plugins"
+      "owner": "RinDig",
+      "name": "icm-architect",
+      "fullName": "RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "starsTotal": 7757,
+      "starsSince": 2723,
+      "url": "https://github.com/RinDig/icm-architect"
     },
     {
       "rank": 9,
+      "owner": "unslothai",
+      "name": "unsloth",
+      "fullName": "unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "starsTotal": 81846,
+      "starsSince": 476,
+      "url": "https://github.com/unslothai/unsloth"
+    },
+    {
+      "rank": 10,
       "owner": "thesysdev",
       "name": "openui",
       "fullName": "thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "starsTotal": 18547,
-      "starsSince": 964,
+      "starsTotal": 19846,
+      "starsSince": 1056,
       "url": "https://github.com/thesysdev/openui"
-    },
-    {
-      "rank": 10,
-      "owner": "Alishahryar1",
-      "name": "free-claude-code",
-      "fullName": "Alishahryar1/free-claude-code",
-      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-      "language": "Python",
-      "starsTotal": 77540,
-      "starsSince": 397,
-      "url": "https://github.com/Alishahryar1/free-claude-code"
     }
   ],
-  "updatedAt": "2026-12-06T08:23:54.821Z"
+  "updatedAt": "2026-12-07T09:15:08.776Z"
 }
