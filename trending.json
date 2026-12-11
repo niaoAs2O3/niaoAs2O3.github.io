@@ -2,58 +2,58 @@
   "data": [
     {
       "rank": 1,
-      "owner": "langbot-app",
-      "name": "LangBot",
-      "fullName": "langbot-app/LangBot",
-      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "starsTotal": 21304,
-      "starsSince": 845,
-      "url": "https://github.com/langbot-app/LangBot"
-    },
-    {
-      "rank": 2,
-      "owner": "magnitudedev",
-      "name": "magnitude",
-      "fullName": "magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "language": "Rust",
-      "starsTotal": 15886,
-      "starsSince": 1750,
-      "url": "https://github.com/magnitudedev/magnitude"
-    },
-    {
-      "rank": 3,
       "owner": "mksglu",
       "name": "context-mode",
       "fullName": "mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "starsTotal": 35716,
-      "starsSince": 438,
+      "starsTotal": 36350,
+      "starsSince": 469,
       "url": "https://github.com/mksglu/context-mode"
     },
     {
-      "rank": 4,
-      "owner": "forcedotcom",
-      "name": "sf-skills",
-      "fullName": "forcedotcom/sf-skills",
-      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "rank": 2,
+      "owner": "cloudflare",
+      "name": "security-audit-skill",
+      "fullName": "cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "starsTotal": 84721,
+      "starsSince": 453,
+      "url": "https://github.com/cloudflare/security-audit-skill"
+    },
+    {
+      "rank": 3,
+      "owner": "langbot-app",
+      "name": "LangBot",
+      "fullName": "langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "starsTotal": 1272,
-      "starsSince": 4,
-      "url": "https://github.com/forcedotcom/sf-skills"
+      "starsTotal": 22783,
+      "starsSince": 1555,
+      "url": "https://github.com/langbot-app/LangBot"
+    },
+    {
+      "rank": 4,
+      "owner": "koala73",
+      "name": "worldmonitor",
+      "fullName": "koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "starsTotal": 92757,
+      "starsSince": 673,
+      "url": "https://github.com/koala73/worldmonitor"
     },
     {
       "rank": 5,
-      "owner": "NousResearch",
-      "name": "hermes-agent",
-      "fullName": "NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
+      "owner": "KKKKhazix",
+      "name": "khazix-skills",
+      "fullName": "KKKKhazix/khazix-skills",
+      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents",
       "language": "Python",
-      "starsTotal": 269974,
-      "starsSince": 376,
-      "url": "https://github.com/NousResearch/hermes-agent"
+      "starsTotal": 23380,
+      "starsSince": 175,
+      "url": "https://github.com/KKKKhazix/khazix-skills"
     },
     {
       "rank": 6,
@@ -62,54 +62,54 @@
       "fullName": "hindsightai/hindsight",
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
-      "starsTotal": 69259,
-      "starsSince": 2236,
+      "starsTotal": 70505,
+      "starsSince": 1288,
       "url": "https://github.com/hindsightai/hindsight"
     },
     {
       "rank": 7,
-      "owner": "XiaomingX",
-      "name": "ai-money-maker-handbook",
-      "fullName": "XiaomingX/ai-money-maker-handbook",
-      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-      "language": "CSS",
-      "starsTotal": 10662,
-      "starsSince": 1193,
-      "url": "https://github.com/XiaomingX/ai-money-maker-handbook"
+      "owner": "forcedotcom",
+      "name": "sf-skills",
+      "fullName": "forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "language": "Python",
+      "starsTotal": 1456,
+      "starsSince": 213,
+      "url": "https://github.com/forcedotcom/sf-skills"
     },
     {
       "rank": 8,
-      "owner": "zed-industries",
-      "name": "gpui",
-      "fullName": "zed-industries/gpui",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "language": "Rust",
-      "starsTotal": 4184,
-      "starsSince": 918,
-      "url": "https://github.com/zed-industries/gpui"
-    },
-    {
-      "rank": 9,
-      "owner": "koala73",
-      "name": "worldmonitor",
-      "fullName": "koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
-      "starsTotal": 92077,
-      "starsSince": 104,
-      "url": "https://github.com/koala73/worldmonitor"
-    },
-    {
-      "rank": 10,
       "owner": "MiniMax-AI",
       "name": "minimax-code",
       "fullName": "MiniMax-AI/minimax-code",
       "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
       "language": "TypeScript",
-      "starsTotal": 2851,
-      "starsSince": 200,
+      "starsTotal": 3253,
+      "starsSince": 413,
       "url": "https://github.com/MiniMax-AI/minimax-code"
+    },
+    {
+      "rank": 9,
+      "owner": "MervinPraison",
+      "name": "PraisonAI",
+      "fullName": "MervinPraison/PraisonAI",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "language": "Python",
+      "starsTotal": 9980,
+      "starsSince": 24,
+      "url": "https://github.com/MervinPraison/PraisonAI"
+    },
+    {
+      "rank": 10,
+      "owner": "DietrichGebert",
+      "name": "ponytail",
+      "fullName": "DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "starsTotal": 209045,
+      "starsSince": 645,
+      "url": "https://github.com/DietrichGebert/ponytail"
     }
   ],
-  "updatedAt": "2026-12-10T14:56:47.069Z"
+  "updatedAt": "2026-12-11T15:57:45.886Z"
 }
