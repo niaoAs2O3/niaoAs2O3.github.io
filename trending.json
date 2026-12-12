@@ -7,97 +7,97 @@
       "fullName": "mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "starsTotal": 36350,
-      "starsSince": 469,
+      "starsTotal": 37528,
+      "starsSince": 1273,
       "url": "https://github.com/mksglu/context-mode"
     },
     {
       "rank": 2,
-      "owner": "cloudflare",
-      "name": "security-audit-skill",
-      "fullName": "cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "language": "JavaScript",
-      "starsTotal": 84721,
-      "starsSince": 453,
-      "url": "https://github.com/cloudflare/security-audit-skill"
+      "owner": "zed-industries",
+      "name": "gpui",
+      "fullName": "zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "starsTotal": 5772,
+      "starsSince": 648,
+      "url": "https://github.com/zed-industries/gpui"
     },
     {
       "rank": 3,
       "owner": "langbot-app",
       "name": "LangBot",
       "fullName": "langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "starsTotal": 22783,
-      "starsSince": 1555,
+      "starsTotal": 23652,
+      "starsSince": 926,
       "url": "https://github.com/langbot-app/LangBot"
     },
     {
       "rank": 4,
+      "owner": "BaaRai",
+      "name": "ARTEX",
+      "fullName": "BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "starsTotal": 38712,
+      "starsSince": 1501,
+      "url": "https://github.com/BaaRai/ARTEX"
+    },
+    {
+      "rank": 5,
+      "owner": "PathOfBuildingCommunity",
+      "name": "PathOfBuilding-PoE2",
+      "fullName": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "description": "",
+      "language": "Lua",
+      "starsTotal": 2155,
+      "starsSince": 108,
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+    },
+    {
+      "rank": 6,
+      "owner": "cloudflare",
+      "name": "security-audit-skill",
+      "fullName": "cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "starsTotal": 85949,
+      "starsSince": 1418,
+      "url": "https://github.com/cloudflare/security-audit-skill"
+    },
+    {
+      "rank": 7,
       "owner": "koala73",
       "name": "worldmonitor",
       "fullName": "koala73/worldmonitor",
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
-      "starsTotal": 92757,
-      "starsSince": 673,
+      "starsTotal": 93294,
+      "starsSince": 608,
       "url": "https://github.com/koala73/worldmonitor"
     },
     {
-      "rank": 5,
-      "owner": "KKKKhazix",
-      "name": "khazix-skills",
-      "fullName": "KKKKhazix/khazix-skills",
-      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents",
-      "language": "Python",
-      "starsTotal": 23380,
-      "starsSince": 175,
-      "url": "https://github.com/KKKKhazix/khazix-skills"
-    },
-    {
-      "rank": 6,
-      "owner": "hindsightai",
-      "name": "hindsight",
-      "fullName": "hindsightai/hindsight",
-      "description": "Hindsight: Agent Memory That Learns",
-      "language": "Python",
-      "starsTotal": 70505,
-      "starsSince": 1288,
-      "url": "https://github.com/hindsightai/hindsight"
-    },
-    {
-      "rank": 7,
-      "owner": "forcedotcom",
-      "name": "sf-skills",
-      "fullName": "forcedotcom/sf-skills",
-      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-      "language": "Python",
-      "starsTotal": 1456,
-      "starsSince": 213,
-      "url": "https://github.com/forcedotcom/sf-skills"
-    },
-    {
       "rank": 8,
-      "owner": "MiniMax-AI",
-      "name": "minimax-code",
-      "fullName": "MiniMax-AI/minimax-code",
-      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "owner": "CopilotKit",
+      "name": "OpenBot",
+      "fullName": "CopilotKit/OpenBot",
+      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
       "language": "TypeScript",
-      "starsTotal": 3253,
-      "starsSince": 413,
-      "url": "https://github.com/MiniMax-AI/minimax-code"
+      "starsTotal": 15371,
+      "starsSince": 223,
+      "url": "https://github.com/CopilotKit/OpenBot"
     },
     {
       "rank": 9,
-      "owner": "MervinPraison",
-      "name": "PraisonAI",
-      "fullName": "MervinPraison/PraisonAI",
-      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "owner": "NousResearch",
+      "name": "hermes-agent",
+      "fullName": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
       "language": "Python",
-      "starsTotal": 9980,
-      "starsSince": 24,
-      "url": "https://github.com/MervinPraison/PraisonAI"
+      "starsTotal": 270918,
+      "starsSince": 336,
+      "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
       "rank": 10,
@@ -106,10 +106,10 @@
       "fullName": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
-      "starsTotal": 209045,
-      "starsSince": 645,
+      "starsTotal": 210126,
+      "starsSince": 1110,
       "url": "https://github.com/DietrichGebert/ponytail"
     }
   ],
-  "updatedAt": "2026-12-11T15:57:45.886Z"
+  "updatedAt": "2026-12-12T15:13:08.764Z"
 }
