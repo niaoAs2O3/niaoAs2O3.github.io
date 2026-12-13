@@ -7,109 +7,109 @@
       "fullName": "mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "starsTotal": 37528,
-      "starsSince": 1273,
+      "starsTotal": 38504,
+      "starsSince": 1067,
       "url": "https://github.com/mksglu/context-mode"
     },
     {
       "rank": 2,
-      "owner": "zed-industries",
-      "name": "gpui",
-      "fullName": "zed-industries/gpui",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "language": "Rust",
-      "starsTotal": 5772,
-      "starsSince": 648,
-      "url": "https://github.com/zed-industries/gpui"
-    },
-    {
-      "rank": 3,
-      "owner": "langbot-app",
-      "name": "LangBot",
-      "fullName": "langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "starsTotal": 23652,
-      "starsSince": 926,
-      "url": "https://github.com/langbot-app/LangBot"
-    },
-    {
-      "rank": 4,
-      "owner": "BaaRai",
-      "name": "ARTEX",
-      "fullName": "BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "language": "Go",
-      "starsTotal": 38712,
-      "starsSince": 1501,
-      "url": "https://github.com/BaaRai/ARTEX"
-    },
-    {
-      "rank": 5,
-      "owner": "PathOfBuildingCommunity",
-      "name": "PathOfBuilding-PoE2",
-      "fullName": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "description": "",
-      "language": "Lua",
-      "starsTotal": 2155,
-      "starsSince": 108,
-      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
-    },
-    {
-      "rank": 6,
-      "owner": "cloudflare",
-      "name": "security-audit-skill",
-      "fullName": "cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "language": "JavaScript",
-      "starsTotal": 85949,
-      "starsSince": 1418,
-      "url": "https://github.com/cloudflare/security-audit-skill"
-    },
-    {
-      "rank": 7,
-      "owner": "koala73",
-      "name": "worldmonitor",
-      "fullName": "koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
-      "starsTotal": 93294,
-      "starsSince": 608,
-      "url": "https://github.com/koala73/worldmonitor"
-    },
-    {
-      "rank": 8,
-      "owner": "CopilotKit",
-      "name": "OpenBot",
-      "fullName": "CopilotKit/OpenBot",
-      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-      "language": "TypeScript",
-      "starsTotal": 15371,
-      "starsSince": 223,
-      "url": "https://github.com/CopilotKit/OpenBot"
-    },
-    {
-      "rank": 9,
-      "owner": "NousResearch",
-      "name": "hermes-agent",
-      "fullName": "NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "language": "Python",
-      "starsTotal": 270918,
-      "starsSince": 336,
-      "url": "https://github.com/NousResearch/hermes-agent"
-    },
-    {
-      "rank": 10,
       "owner": "DietrichGebert",
       "name": "ponytail",
       "fullName": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
-      "starsTotal": 210126,
-      "starsSince": 1110,
+      "starsTotal": 211362,
+      "starsSince": 1323,
       "url": "https://github.com/DietrichGebert/ponytail"
+    },
+    {
+      "rank": 3,
+      "owner": "cloudflare",
+      "name": "security-audit-skill",
+      "fullName": "cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "starsTotal": 86701,
+      "starsSince": 835,
+      "url": "https://github.com/cloudflare/security-audit-skill"
+    },
+    {
+      "rank": 4,
+      "owner": "twobirdsfly",
+      "name": "Hentai-Park",
+      "fullName": "twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "starsTotal": 10909,
+      "starsSince": 1651,
+      "url": "https://github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "rank": 5,
+      "owner": "koala73",
+      "name": "worldmonitor",
+      "fullName": "koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "starsTotal": 93861,
+      "starsSince": 606,
+      "url": "https://github.com/koala73/worldmonitor"
+    },
+    {
+      "rank": 6,
+      "owner": "KeygraphHQ",
+      "name": "shannon",
+      "fullName": "KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "starsTotal": 53152,
+      "starsSince": 78,
+      "url": "https://github.com/KeygraphHQ/shannon"
+    },
+    {
+      "rank": 7,
+      "owner": "AlexsJones",
+      "name": "llmfit",
+      "fullName": "AlexsJones/llmfit",
+      "description": "Hundreds of models &amp; providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "starsTotal": 40024,
+      "starsSince": 193,
+      "url": "https://github.com/AlexsJones/llmfit"
+    },
+    {
+      "rank": 8,
+      "owner": "NousResearch",
+      "name": "hermes-agent",
+      "fullName": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "starsTotal": 271419,
+      "starsSince": 579,
+      "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "rank": 9,
+      "owner": "shiyu-coder",
+      "name": "Kronos",
+      "fullName": "shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "language": "Python",
+      "starsTotal": 48913,
+      "starsSince": 65,
+      "url": "https://github.com/shiyu-coder/Kronos"
+    },
+    {
+      "rank": 10,
+      "owner": "MervinPraison",
+      "name": "PraisonAI",
+      "fullName": "MervinPraison/PraisonAI",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "language": "Python",
+      "starsTotal": 10175,
+      "starsSince": 27,
+      "url": "https://github.com/MervinPraison/PraisonAI"
     }
   ],
-  "updatedAt": "2026-12-12T15:13:08.764Z"
+  "updatedAt": "2026-12-13T14:00:06.933Z"
 }
