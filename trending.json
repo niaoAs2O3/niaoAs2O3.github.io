@@ -2,114 +2,114 @@
   "data": [
     {
       "rank": 1,
+      "owner": "heygen-com",
+      "name": "hyperframes",
+      "fullName": "heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "starsTotal": 103110,
+      "starsSince": 2731,
+      "url": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "rank": 2,
       "owner": "mksglu",
       "name": "context-mode",
       "fullName": "mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "starsTotal": 38504,
-      "starsSince": 1067,
+      "starsTotal": 40006,
+      "starsSince": 1524,
       "url": "https://github.com/mksglu/context-mode"
     },
     {
-      "rank": 2,
-      "owner": "DietrichGebert",
-      "name": "ponytail",
-      "fullName": "DietrichGebert/ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "language": "JavaScript",
-      "starsTotal": 211362,
-      "starsSince": 1323,
-      "url": "https://github.com/DietrichGebert/ponytail"
-    },
-    {
       "rank": 3,
-      "owner": "cloudflare",
-      "name": "security-audit-skill",
-      "fullName": "cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "language": "JavaScript",
-      "starsTotal": 86701,
-      "starsSince": 835,
-      "url": "https://github.com/cloudflare/security-audit-skill"
+      "owner": "abhinavxd",
+      "name": "libredesk",
+      "fullName": "abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "starsTotal": 4712,
+      "starsSince": 773,
+      "url": "https://github.com/abhinavxd/libredesk"
     },
     {
       "rank": 4,
+      "owner": "horizon-rust",
+      "name": "horizon",
+      "fullName": "horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "starsTotal": 12436,
+      "starsSince": 131,
+      "url": "https://github.com/horizon-rust/horizon"
+    },
+    {
+      "rank": 5,
+      "owner": "openai",
+      "name": "skills",
+      "fullName": "openai/skills",
+      "description": "Skills Catalog for Codex",
+      "language": "Python",
+      "starsTotal": 29703,
+      "starsSince": 99,
+      "url": "https://github.com/openai/skills"
+    },
+    {
+      "rank": 6,
+      "owner": "Alishahryar1",
+      "name": "free-claude-code",
+      "fullName": "Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "starsTotal": 79730,
+      "starsSince": 500,
+      "url": "https://github.com/Alishahryar1/free-claude-code"
+    },
+    {
+      "rank": 7,
       "owner": "twobirdsfly",
       "name": "Hentai-Park",
       "fullName": "twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
-      "starsTotal": 10909,
-      "starsSince": 1651,
+      "starsTotal": 14452,
+      "starsSince": 3388,
       "url": "https://github.com/twobirdsfly/Hentai-Park"
     },
     {
-      "rank": 5,
-      "owner": "koala73",
-      "name": "worldmonitor",
-      "fullName": "koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
-      "starsTotal": 93861,
-      "starsSince": 606,
-      "url": "https://github.com/koala73/worldmonitor"
-    },
-    {
-      "rank": 6,
-      "owner": "KeygraphHQ",
-      "name": "shannon",
-      "fullName": "KeygraphHQ/shannon",
-      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "language": "TypeScript",
-      "starsTotal": 53152,
-      "starsSince": 78,
-      "url": "https://github.com/KeygraphHQ/shannon"
-    },
-    {
-      "rank": 7,
+      "rank": 8,
       "owner": "AlexsJones",
       "name": "llmfit",
       "fullName": "AlexsJones/llmfit",
       "description": "Hundreds of models &amp; providers. One command to find what runs on your hardware.",
       "language": "Rust",
-      "starsTotal": 40024,
-      "starsSince": 193,
+      "starsTotal": 40596,
+      "starsSince": 553,
       "url": "https://github.com/AlexsJones/llmfit"
     },
     {
-      "rank": 8,
+      "rank": 9,
+      "owner": "KeygraphHQ",
+      "name": "shannon",
+      "fullName": "KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "starsTotal": 53855,
+      "starsSince": 672,
+      "url": "https://github.com/KeygraphHQ/shannon"
+    },
+    {
+      "rank": 10,
       "owner": "NousResearch",
       "name": "hermes-agent",
       "fullName": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "starsTotal": 271419,
-      "starsSince": 579,
+      "starsTotal": 272065,
+      "starsSince": 676,
       "url": "https://github.com/NousResearch/hermes-agent"
-    },
-    {
-      "rank": 9,
-      "owner": "shiyu-coder",
-      "name": "Kronos",
-      "fullName": "shiyu-coder/Kronos",
-      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "language": "Python",
-      "starsTotal": 48913,
-      "starsSince": 65,
-      "url": "https://github.com/shiyu-coder/Kronos"
-    },
-    {
-      "rank": 10,
-      "owner": "MervinPraison",
-      "name": "PraisonAI",
-      "fullName": "MervinPraison/PraisonAI",
-      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "language": "Python",
-      "starsTotal": 10175,
-      "starsSince": 27,
-      "url": "https://github.com/MervinPraison/PraisonAI"
     }
   ],
-  "updatedAt": "2026-12-13T14:00:06.933Z"
+  "updatedAt": "2026-12-14T15:03:21.887Z"
 }
