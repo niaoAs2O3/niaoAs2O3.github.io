@@ -2,114 +2,114 @@
   "data": [
     {
       "rank": 1,
-      "owner": "BitterSecurity",
-      "name": "Decepticon",
-      "fullName": "BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "starsTotal": 15604,
-      "starsSince": 1689,
-      "url": "https://github.com/BitterSecurity/Decepticon"
+      "owner": "openai",
+      "name": "plugins",
+      "fullName": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "starsTotal": 9492,
+      "starsSince": 621,
+      "url": "https://github.com/openai/plugins"
     },
     {
       "rank": 2,
-      "owner": "heygen-com",
-      "name": "hyperframes",
-      "fullName": "heygen-com/hyperframes",
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "language": "TypeScript",
-      "starsTotal": 106440,
-      "starsSince": 3188,
-      "url": "https://github.com/heygen-com/hyperframes"
-    },
-    {
-      "rank": 3,
-      "owner": "NousResearch",
-      "name": "hermes-agent",
-      "fullName": "NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "language": "Python",
-      "starsTotal": 272899,
-      "starsSince": 671,
-      "url": "https://github.com/NousResearch/hermes-agent"
-    },
-    {
-      "rank": 4,
-      "owner": "horizon-rust",
-      "name": "horizon",
-      "fullName": "horizon-rust/horizon",
-      "description": "Minecraft 26.3 rewritten in Rust.",
-      "language": "Rust",
-      "starsTotal": 13824,
-      "starsSince": 1215,
-      "url": "https://github.com/horizon-rust/horizon"
-    },
-    {
-      "rank": 5,
-      "owner": "twobirdsfly",
-      "name": "Hentai-Park",
-      "fullName": "twobirdsfly/Hentai-Park",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "language": "TypeScript",
-      "starsTotal": 17216,
-      "starsSince": 2655,
-      "url": "https://github.com/twobirdsfly/Hentai-Park"
-    },
-    {
-      "rank": 6,
-      "owner": "obra",
-      "name": "superpowers",
-      "fullName": "obra/superpowers",
-      "description": "An agentic skills framework &amp; software development methodology that works.",
-      "language": "Shell",
-      "starsTotal": 338413,
-      "starsSince": 589,
-      "url": "https://github.com/obra/superpowers"
-    },
-    {
-      "rank": 7,
-      "owner": "mksglu",
-      "name": "context-mode",
-      "fullName": "mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "language": "JavaScript",
-      "starsTotal": 41063,
-      "starsSince": 970,
-      "url": "https://github.com/mksglu/context-mode"
-    },
-    {
-      "rank": 8,
-      "owner": "shiyu-coder",
-      "name": "Kronos",
-      "fullName": "shiyu-coder/Kronos",
-      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "language": "Python",
-      "starsTotal": 49401,
-      "starsSince": 109,
-      "url": "https://github.com/shiyu-coder/Kronos"
-    },
-    {
-      "rank": 9,
-      "owner": "mattpocock",
-      "name": "skills",
-      "fullName": "mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "starsTotal": 348101,
-      "starsSince": 904,
-      "url": "https://github.com/mattpocock/skills"
-    },
-    {
-      "rank": 10,
       "owner": "danieldaeschle",
       "name": "rusty-teams",
       "fullName": "danieldaeschle/rusty-teams",
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
-      "starsTotal": 1715,
-      "starsSince": 616,
+      "starsTotal": 2234,
+      "starsSince": 830,
       "url": "https://github.com/danieldaeschle/rusty-teams"
+    },
+    {
+      "rank": 3,
+      "owner": "heygen-com",
+      "name": "hyperframes",
+      "fullName": "heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "starsTotal": 107798,
+      "starsSince": 2126,
+      "url": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "rank": 4,
+      "owner": "shanraisshan",
+      "name": "claude-code-best-practice",
+      "fullName": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "starsTotal": 70677,
+      "starsSince": 160,
+      "url": "https://github.com/shanraisshan/claude-code-best-practice"
+    },
+    {
+      "rank": 5,
+      "owner": "mattpocock",
+      "name": "skills",
+      "fullName": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "starsTotal": 348976,
+      "starsSince": 1313,
+      "url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "rank": 6,
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "fullName": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "starsTotal": 17165,
+      "starsSince": 2615,
+      "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+      "rank": 7,
+      "owner": "Zaneris",
+      "name": "passenger",
+      "fullName": "Zaneris/passenger",
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "language": "C#",
+      "starsTotal": 1663,
+      "starsSince": 521,
+      "url": "https://github.com/Zaneris/passenger"
+    },
+    {
+      "rank": 8,
+      "owner": "horizon-rust",
+      "name": "horizon",
+      "fullName": "horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "starsTotal": 14470,
+      "starsSince": 1040,
+      "url": "https://github.com/horizon-rust/horizon"
+    },
+    {
+      "rank": 9,
+      "owner": "jamwithai",
+      "name": "production-agentic-rag-course",
+      "fullName": "jamwithai/production-agentic-rag-course",
+      "description": "",
+      "language": "Python",
+      "starsTotal": 10687,
+      "starsSince": 170,
+      "url": "https://github.com/jamwithai/production-agentic-rag-course"
+    },
+    {
+      "rank": 10,
+      "owner": "vllm-project",
+      "name": "vllm-ascend",
+      "fullName": "vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "language": "Python",
+      "starsTotal": 3294,
+      "starsSince": 6,
+      "url": "https://github.com/vllm-project/vllm-ascend"
     }
   ],
-  "updatedAt": "2026-12-15T19:55:46.826Z"
+  "updatedAt": "2026-12-16T11:59:07.976Z"
 }
