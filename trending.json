@@ -7,8 +7,8 @@
       "fullName": "openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "starsTotal": 9492,
-      "starsSince": 621,
+      "starsTotal": 10439,
+      "starsSince": 620,
       "url": "https://github.com/openai/plugins"
     },
     {
@@ -18,8 +18,8 @@
       "fullName": "danieldaeschle/rusty-teams",
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
-      "starsTotal": 2234,
-      "starsSince": 830,
+      "starsTotal": 2742,
+      "starsSince": 825,
       "url": "https://github.com/danieldaeschle/rusty-teams"
     },
     {
@@ -29,8 +29,8 @@
       "fullName": "heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
-      "starsTotal": 107798,
-      "starsSince": 2126,
+      "starsTotal": 109025,
+      "starsSince": 2118,
       "url": "https://github.com/heygen-com/hyperframes"
     },
     {
@@ -40,8 +40,8 @@
       "fullName": "shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "starsTotal": 70677,
-      "starsSince": 160,
+      "starsTotal": 71639,
+      "starsSince": 753,
       "url": "https://github.com/shanraisshan/claude-code-best-practice"
     },
     {
@@ -51,7 +51,7 @@
       "fullName": "mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "starsTotal": 348976,
+      "starsTotal": 349967,
       "starsSince": 1313,
       "url": "https://github.com/mattpocock/skills"
     },
@@ -62,8 +62,8 @@
       "fullName": "BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "starsTotal": 17165,
-      "starsSince": 2615,
+      "starsTotal": 18282,
+      "starsSince": 2614,
       "url": "https://github.com/BitterSecurity/Decepticon"
     },
     {
@@ -73,8 +73,8 @@
       "fullName": "Zaneris/passenger",
       "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
       "language": "C#",
-      "starsTotal": 1663,
-      "starsSince": 521,
+      "starsTotal": 1973,
+      "starsSince": 523,
       "url": "https://github.com/Zaneris/passenger"
     },
     {
@@ -84,7 +84,7 @@
       "fullName": "horizon-rust/horizon",
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
-      "starsTotal": 14470,
+      "starsTotal": 14958,
       "starsSince": 1040,
       "url": "https://github.com/horizon-rust/horizon"
     },
@@ -95,8 +95,8 @@
       "fullName": "jamwithai/production-agentic-rag-course",
       "description": "",
       "language": "Python",
-      "starsTotal": 10687,
-      "starsSince": 170,
+      "starsTotal": 11034,
+      "starsSince": 173,
       "url": "https://github.com/jamwithai/production-agentic-rag-course"
     },
     {
@@ -106,10 +106,10 @@
       "fullName": "vllm-project/vllm-ascend",
       "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "language": "Python",
-      "starsTotal": 3294,
+      "starsTotal": 3411,
       "starsSince": 6,
       "url": "https://github.com/vllm-project/vllm-ascend"
     }
   ],
-  "updatedAt": "2026-12-16T11:59:07.976Z"
+  "updatedAt": "2026-12-17T06:47:25.750Z"
 }
