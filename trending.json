@@ -2,14 +2,14 @@
   "data": [
     {
       "rank": 1,
-      "owner": "mattpocock",
-      "name": "skills",
-      "fullName": "mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "starsTotal": 352253,
-      "starsSince": 1243,
-      "url": "https://github.com/mattpocock/skills"
+      "owner": "google",
+      "name": "GNM",
+      "fullName": "google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "starsTotal": 3184,
+      "starsSince": 351,
+      "url": "https://github.com/google/GNM"
     },
     {
       "rank": 2,
@@ -18,42 +18,42 @@
       "fullName": "Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "starsTotal": 4255,
-      "starsSince": 677,
+      "starsTotal": 5591,
+      "starsSince": 1319,
       "url": "https://github.com/Leonxlnx/cinetic"
     },
     {
       "rank": 3,
-      "owner": "openai",
-      "name": "plugins",
-      "fullName": "openai/plugins",
-      "description": "OpenAI Plugins",
-      "language": "JavaScript",
-      "starsTotal": 12083,
-      "starsSince": 1136,
-      "url": "https://github.com/openai/plugins"
+      "owner": "sickn33",
+      "name": "agentic-awesome-skills",
+      "fullName": "sickn33/agentic-awesome-skills",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "starsTotal": 52269,
+      "starsSince": 91,
+      "url": "https://github.com/sickn33/agentic-awesome-skills"
     },
     {
       "rank": 4,
-      "owner": "php",
-      "name": "php-src",
-      "fullName": "php/php-src",
-      "description": "The PHP Interpreter",
-      "language": "C",
-      "starsTotal": 42005,
-      "starsSince": 24,
-      "url": "https://github.com/php/php-src"
+      "owner": "HiveForensics-AI",
+      "name": "knolo-core",
+      "fullName": "HiveForensics-AI/knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "language": "JavaScript",
+      "starsTotal": 523,
+      "starsSince": 21,
+      "url": "https://github.com/HiveForensics-AI/knolo-core"
     },
     {
       "rank": 5,
-      "owner": "google-gemini",
-      "name": "gemini-skills",
-      "fullName": "google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "language": "Python",
-      "starsTotal": 6667,
-      "starsSince": 718,
-      "url": "https://github.com/google-gemini/gemini-skills"
+      "owner": "mattpocock",
+      "name": "skills",
+      "fullName": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "starsTotal": 353212,
+      "starsSince": 1170,
+      "url": "https://github.com/mattpocock/skills"
     },
     {
       "rank": 6,
@@ -62,54 +62,54 @@
       "fullName": "commaai/openpilot",
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
-      "starsTotal": 65899,
-      "starsSince": 719,
+      "starsTotal": 66263,
+      "starsSince": 382,
       "url": "https://github.com/commaai/openpilot"
     },
     {
       "rank": 7,
-      "owner": "shanraisshan",
-      "name": "claude-code-best-practice",
-      "fullName": "shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "language": "HTML",
-      "starsTotal": 73733,
-      "starsSince": 1184,
-      "url": "https://github.com/shanraisshan/claude-code-best-practice"
-    },
-    {
-      "rank": 8,
-      "owner": "obra",
-      "name": "superpowers",
-      "fullName": "obra/superpowers",
-      "description": "An agentic skills framework &amp; software development methodology that works.",
-      "language": "Shell",
-      "starsTotal": 340529,
-      "starsSince": 712,
-      "url": "https://github.com/obra/superpowers"
-    },
-    {
-      "rank": 9,
-      "owner": "unitycatalog",
-      "name": "unitycatalog",
-      "fullName": "unitycatalog/unitycatalog",
-      "description": "Open, Multi-modal Catalog for Data &amp; AI",
-      "language": "Java",
-      "starsTotal": 4097,
-      "starsSince": 68,
-      "url": "https://github.com/unitycatalog/unitycatalog"
-    },
-    {
-      "rank": 10,
       "owner": "fastrepl",
       "name": "anarlog",
       "fullName": "fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
       "language": "Rust",
-      "starsTotal": 10673,
-      "starsSince": 24,
+      "starsTotal": 11193,
+      "starsSince": 595,
       "url": "https://github.com/fastrepl/anarlog"
+    },
+    {
+      "rank": 8,
+      "owner": "NVIDIA",
+      "name": "physicsnemo",
+      "fullName": "NVIDIA/physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "language": "Python",
+      "starsTotal": 4177,
+      "starsSince": 304,
+      "url": "https://github.com/NVIDIA/physicsnemo"
+    },
+    {
+      "rank": 9,
+      "owner": "antirez",
+      "name": "ds4",
+      "fullName": "antirez/ds4",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "language": "C",
+      "starsTotal": 24904,
+      "starsSince": 77,
+      "url": "https://github.com/antirez/ds4"
+    },
+    {
+      "rank": 10,
+      "owner": "0x4m4",
+      "name": "hexstrike-ai",
+      "fullName": "0x4m4/hexstrike-ai",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "language": "Python",
+      "starsTotal": 15846,
+      "starsSince": 299,
+      "url": "https://github.com/0x4m4/hexstrike-ai"
     }
   ],
-  "updatedAt": "2026-12-19T05:50:50.596Z"
+  "updatedAt": "2026-12-20T05:48:10.523Z"
 }
