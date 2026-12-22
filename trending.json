@@ -2,114 +2,114 @@
   "data": [
     {
       "rank": 1,
-      "owner": "google",
-      "name": "GNM",
-      "fullName": "google/GNM",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "owner": "sickn33",
+      "name": "agentic-awesome-skills",
+      "fullName": "sickn33/agentic-awesome-skills",
+      "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
-      "starsTotal": 4774,
-      "starsSince": 1240,
-      "url": "https://github.com/google/GNM"
+      "starsTotal": 53730,
+      "starsSince": 753,
+      "url": "https://github.com/sickn33/agentic-awesome-skills"
     },
     {
       "rank": 2,
-      "owner": "HiveForensics-AI",
-      "name": "knolo-core",
-      "fullName": "HiveForensics-AI/knolo-core",
-      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-      "language": "JavaScript",
-      "starsTotal": 959,
-      "starsSince": 327,
-      "url": "https://github.com/HiveForensics-AI/knolo-core"
-    },
-    {
-      "rank": 3,
       "owner": "Leonxlnx",
       "name": "cinetic",
       "fullName": "Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "starsTotal": 7433,
-      "starsSince": 1369,
+      "starsTotal": 9442,
+      "starsSince": 1926,
       "url": "https://github.com/Leonxlnx/cinetic"
     },
     {
+      "rank": 3,
+      "owner": "google",
+      "name": "GNM",
+      "fullName": "google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "starsTotal": 7276,
+      "starsSince": 1839,
+      "url": "https://github.com/google/GNM"
+    },
+    {
       "rank": 4,
-      "owner": "ag-ui-protocol",
-      "name": "ag-ui",
-      "fullName": "ag-ui-protocol/ag-ui",
-      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "owner": "openhackai",
+      "name": "OpenHack",
+      "fullName": "openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
       "language": "TypeScript",
-      "starsTotal": 23507,
-      "starsSince": 57,
-      "url": "https://github.com/ag-ui-protocol/ag-ui"
+      "starsTotal": 4381,
+      "starsSince": 1134,
+      "url": "https://github.com/openhackai/OpenHack"
     },
     {
       "rank": 5,
-      "owner": "1jehuang",
-      "name": "jcode",
-      "fullName": "1jehuang/jcode",
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "language": "Rust",
-      "starsTotal": 23194,
-      "starsSince": 180,
-      "url": "https://github.com/1jehuang/jcode"
+      "owner": "debpalash",
+      "name": "VoiceStudio",
+      "fullName": "debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.",
+      "language": "Python",
+      "starsTotal": 133614,
+      "starsSince": 1640,
+      "url": "https://github.com/debpalash/VoiceStudio"
     },
     {
       "rank": 6,
-      "owner": "antirez",
-      "name": "ds4",
-      "fullName": "antirez/ds4",
-      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-      "language": "C",
-      "starsTotal": 25129,
-      "starsSince": 202,
-      "url": "https://github.com/antirez/ds4"
-    },
-    {
-      "rank": 7,
-      "owner": "sickn33",
-      "name": "agentic-awesome-skills",
-      "fullName": "sickn33/agentic-awesome-skills",
-      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
-      "starsTotal": 52993,
-      "starsSince": 613,
-      "url": "https://github.com/sickn33/agentic-awesome-skills"
-    },
-    {
-      "rank": 8,
-      "owner": "google-research",
-      "name": "harness2",
-      "fullName": "google-research/harness2",
-      "description": "",
-      "language": "Python",
-      "starsTotal": 31207,
-      "starsSince": 352,
-      "url": "https://github.com/google-research/harness2"
-    },
-    {
-      "rank": 9,
-      "owner": "SnailSploit",
-      "name": "Claude-Red",
-      "fullName": "SnailSploit/Claude-Red",
-      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
-      "language": "Python",
-      "starsTotal": 13102,
-      "starsSince": 188,
-      "url": "https://github.com/SnailSploit/Claude-Red"
-    },
-    {
-      "rank": 10,
       "owner": "fastrepl",
       "name": "anarlog",
       "fullName": "fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
       "language": "Rust",
-      "starsTotal": 11988,
-      "starsSince": 533,
+      "starsTotal": 12784,
+      "starsSince": 793,
       "url": "https://github.com/fastrepl/anarlog"
+    },
+    {
+      "rank": 7,
+      "owner": "HKUDS",
+      "name": "Vibe-Trading",
+      "fullName": "HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "starsTotal": 41936,
+      "starsSince": 311,
+      "url": "https://github.com/HKUDS/Vibe-Trading"
+    },
+    {
+      "rank": 8,
+      "owner": "NVIDIA",
+      "name": "garak",
+      "fullName": "NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "starsTotal": 12108,
+      "starsSince": 678,
+      "url": "https://github.com/NVIDIA/garak"
+    },
+    {
+      "rank": 9,
+      "owner": "scenario-labs",
+      "name": "skills",
+      "fullName": "scenario-labs/skills",
+      "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "language": "Python",
+      "starsTotal": 5856,
+      "starsSince": 115,
+      "url": "https://github.com/scenario-labs/skills"
+    },
+    {
+      "rank": 10,
+      "owner": "affaan-m",
+      "name": "ECC",
+      "fullName": "affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "language": "JavaScript",
+      "starsTotal": 326453,
+      "starsSince": 616,
+      "url": "https://github.com/affaan-m/ECC"
     }
   ],
-  "updatedAt": "2026-12-21T06:39:59.532Z"
+  "updatedAt": "2026-12-22T07:11:47.988Z"
 }
