@@ -2,114 +2,114 @@
   "data": [
     {
       "rank": 1,
+      "owner": "cursor",
+      "name": "plugins",
+      "fullName": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "starsTotal": 33326,
+      "starsSince": 2574,
+      "url": "https://github.com/cursor/plugins"
+    },
+    {
+      "rank": 2,
       "owner": "0x0funky",
       "name": "agent-sprite-forge",
       "fullName": "0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
-      "starsTotal": 13788,
-      "starsSince": 2086,
+      "starsTotal": 15199,
+      "starsSince": 2326,
       "url": "https://github.com/0x0funky/agent-sprite-forge"
     },
     {
-      "rank": 2,
-      "owner": "BitterSecurity",
-      "name": "Decepticon",
-      "fullName": "BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "starsTotal": 30912,
-      "starsSince": 2508,
-      "url": "https://github.com/BitterSecurity/Decepticon"
-    },
-    {
       "rank": 3,
-      "owner": "Thysrael",
-      "name": "Horizon",
-      "fullName": "Thysrael/Horizon",
-      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "language": "Python",
-      "starsTotal": 24165,
-      "starsSince": 1197,
-      "url": "https://github.com/Thysrael/Horizon"
-    },
-    {
-      "rank": 4,
-      "owner": "thisnick",
-      "name": "agent-wechat",
-      "fullName": "thisnick/agent-wechat",
-      "description": "Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端",
-      "language": "Rust",
-      "starsTotal": 5515,
-      "starsSince": 1877,
-      "url": "https://github.com/thisnick/agent-wechat"
-    },
-    {
-      "rank": 5,
-      "owner": "shinyobjectz",
-      "name": "raea",
-      "fullName": "shinyobjectz/raea",
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "language": "TypeScript",
-      "starsTotal": 8344,
-      "starsSince": 295,
-      "url": "https://github.com/shinyobjectz/raea"
-    },
-    {
-      "rank": 6,
-      "owner": "infiniflow",
-      "name": "ragflow",
-      "fullName": "infiniflow/ragflow",
-      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "language": "Go",
-      "starsTotal": 96866,
-      "starsSince": 280,
-      "url": "https://github.com/infiniflow/ragflow"
-    },
-    {
-      "rank": 7,
-      "owner": "Panniantong",
-      "name": "Agent-Reach",
-      "fullName": "Panniantong/Agent-Reach",
-      "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "language": "Python",
-      "starsTotal": 130730,
-      "starsSince": 1676,
-      "url": "https://github.com/Panniantong/Agent-Reach"
-    },
-    {
-      "rank": 8,
       "owner": "mattpocock",
       "name": "skills",
       "fullName": "mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "starsTotal": 361338,
-      "starsSince": 1134,
+      "starsTotal": 362806,
+      "starsSince": 1689,
       "url": "https://github.com/mattpocock/skills"
     },
     {
-      "rank": 9,
+      "rank": 4,
+      "owner": "OpenBMB",
+      "name": "VoxCPM",
+      "fullName": "OpenBMB/VoxCPM",
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "language": "Python",
+      "starsTotal": 46951,
+      "starsSince": 495,
+      "url": "https://github.com/OpenBMB/VoxCPM"
+    },
+    {
+      "rank": 5,
       "owner": "pbakaus",
       "name": "impeccable",
       "fullName": "pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
-      "starsTotal": 133301,
-      "starsSince": 561,
+      "starsTotal": 134298,
+      "starsSince": 1065,
       "url": "https://github.com/pbakaus/impeccable"
     },
     {
-      "rank": 10,
-      "owner": "HeyPuter",
-      "name": "everything",
-      "fullName": "HeyPuter/everything",
-      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "rank": 6,
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "fullName": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "starsTotal": 32491,
+      "starsSince": 2052,
+      "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+      "rank": 7,
+      "owner": "infiniflow",
+      "name": "ragflow",
+      "fullName": "infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "language": "Go",
+      "starsTotal": 97370,
+      "starsSince": 635,
+      "url": "https://github.com/infiniflow/ragflow"
+    },
+    {
+      "rank": 8,
+      "owner": "thisnick",
+      "name": "agent-wechat",
+      "fullName": "thisnick/agent-wechat",
+      "description": "Paused. Updates: thisnick.me/updates",
+      "language": "HTML",
+      "starsTotal": 5815,
+      "starsSince": 1024,
+      "url": "https://github.com/thisnick/agent-wechat"
+    },
+    {
+      "rank": 9,
+      "owner": "coreyhaines31",
+      "name": "marketingskills",
+      "fullName": "coreyhaines31/marketingskills",
+      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
-      "starsTotal": 18147,
-      "starsSince": 692,
-      "url": "https://github.com/HeyPuter/everything"
+      "starsTotal": 70160,
+      "starsSince": 313,
+      "url": "https://github.com/coreyhaines31/marketingskills"
+    },
+    {
+      "rank": 10,
+      "owner": "opendatalab",
+      "name": "MinerU",
+      "fullName": "opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "starsTotal": 90046,
+      "starsSince": 403,
+      "url": "https://github.com/opendatalab/MinerU"
     }
   ],
-  "updatedAt": "2026-12-30T07:30:01.830Z"
+  "updatedAt": "2026-12-31T07:34:17.600Z"
 }
